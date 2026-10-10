@@ -7,6 +7,7 @@
 
 ### About Me:
 - 🔭 I’m currently working on Concept Recap, Game Development, ML
+- 👨‍💻 **I will be building a complete course on GitHub.**
 - 🌱 Learning **Flask**
 - 👨‍💻 Check out my GUI projects <a href="https://github.com/Drishyaz/Python-GUI-projects/tree/main" target="_blank">here</a>
 - 💬 Ask me about **Design, Code & Games**
