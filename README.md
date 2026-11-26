@@ -1,15 +1,15 @@
 
 <h1 align="center">Hey! It's Drishya Agarwal🙋‍♀️</h1>
 
-<h3 align="center">Assistant Professor, Designer & Developer</h3> 
+<h3 align="center">Assistant Professor, Researcher and Developer</h3> 
 <!-- **Drishyaz/Drishyaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile -->
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=drishyaz&label=Profile%20views&color=0e75b6&style=flat" alt="Drishyaz' profile views" /> </p>
 
 ### About Me:
 - 🔭 I’m currently working on *Concept Recap* -> **Networking, DBMS, DSA**
 - 👨‍💻 **I am building a Complete DSA Course on GitHub.**
-- 🌱 Learning to build **scalable software applications**
-- 👨‍💻 Check out my DSA repository <a href="https://github.com/Drishyaz/Python-GUI-projects/tree/main](https://github.com/Drishyaz/Data-Structures" target="_blank">here</a>
+- 🌱 Learning to build **Scalable Software Applications**
+- 👨‍💻 Check out my DSA repository <a href="https://github.com/Drishyaz/Python-GUI-projects/tree/main](https://github.com/Drishyaz/Data-Structures" target="_blank">**here**</a>
 - 📫 <a href="mailto:drishyaaz01@gmail.com">Let's connect</a>
 
 ### Connect with Me:
