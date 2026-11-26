@@ -9,7 +9,7 @@
 - 🔭 I’m currently working on *Concept Recap* -> **Networking, DBMS, DSA**
 - 👨‍💻 **I am building a Complete DSA Course on GitHub.**
 - 🌱 Learning to build **Scalable Software Applications**
-- 👨‍💻 Check out my DSA repository <a href="https://github.com/Drishyaz/Python-GUI-projects/tree/main](https://github.com/Drishyaz/Data-Structures" target="_blank">**here**</a>
+- 👨‍💻 Check out my DSA repository <a href="https://github.com/Drishyaz/Data-Structures" target="_blank">**here**</a>
 - 📫 <a href="mailto:drishyaaz01@gmail.com">Let's connect</a>
 
 ### Connect with Me:
