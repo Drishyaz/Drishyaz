@@ -11,14 +11,14 @@
 - 🌱 Learning to build **Scalable Software Applications**
 - 👨‍💻 Check out my DSA repository <a href="https://github.com/Drishyaz/Data-Structures" target="_blank">**here**</a>
 - 📚 **Interested in Research**. Open to work on any topic in the field of CSE.
-- 📫 <a href="mailto:drishyaaz01@gmail.com">Let's connect</a>
+- 📫 <a href="mailto:drishyaaz01@gmail.com">Mail me</a>
 
 ### Connect with Me:
 <p align="left">
-<a href="https://linkedin.com/in/drishyaagarwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="drishyaagarwal" height="30" width="40" /></a>
-<a href="https://dribbble.com/drishyaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="drishyaz" height="30" width="40" /></a>
-<a href="https://www.behance.net/drishyaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="drishyaz" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/drishyaaz" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="drishyaaz" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/drishyaagarwal" target="blank">LinkedIn</a>
+<a href="https://www.codewars.com/users/Drishyaz" target="_blank">Codewars</a>
+<a href="https://www.codechef.com/users/drishyaaz" target="blank">Codechef</a>
+<a href="https://leetcode.com/u/drishyaaz01/" target="_blank">Leetcode</a>
 </p>
 
 ### Languages and Tools:
