@@ -6,11 +6,10 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=drishyaz&label=Profile%20views&color=0e75b6&style=flat" alt="Drishyaz' profile views" /> </p>
 
 ### About Me:
-- 🔭 I’m currently working on Concept Recap, Game Development, ML
-- 👨‍💻 **I will be building a complete course on GitHub.**
-- 🌱 Learning **Flask**
-- 👨‍💻 Check out my GUI projects <a href="https://github.com/Drishyaz/Python-GUI-projects/tree/main" target="_blank">here</a>
-- 💬 Ask me about **Design, Code & Games**
+- 🔭 I’m currently working on *Concept Recap* -> **Networking, DBMS, DSA**
+- 👨‍💻 **I am building a Complete DSA Course on GitHub.**
+- 🌱 Learning to build **scalable software applications**
+- 👨‍💻 Check out my DSA repository <a href="https://github.com/Drishyaz/Python-GUI-projects/tree/main](https://github.com/Drishyaz/Data-Structures" target="_blank">here</a>
 - 📫 <a href="mailto:drishyaaz01@gmail.com">Let's connect</a>
 
 ### Connect with Me:
