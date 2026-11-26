@@ -10,6 +10,7 @@
 - 👨‍💻 **I am building a Complete DSA Course on GitHub.**
 - 🌱 Learning to build **Scalable Software Applications**
 - 👨‍💻 Check out my DSA repository <a href="https://github.com/Drishyaz/Data-Structures" target="_blank">**here**</a>
+- 📚 **Interested in Research**. Open to work on any topic in the field of CSE.
 - 📫 <a href="mailto:drishyaaz01@gmail.com">Let's connect</a>
 
 ### Connect with Me:
